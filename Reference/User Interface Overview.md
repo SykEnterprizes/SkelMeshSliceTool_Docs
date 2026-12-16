@@ -148,3 +148,14 @@ After generation:
 
 This step is separated intentionally to allow iteration without regenerating meshes unnecessarily.
 
+RuntimeCutComponentPresets
+---
+Batch Generation is available to create limb sections without capping, for use with the Runtime Component.
+The Runtime Component automatically creates caps where needed on the mesh.  
+Auto generation requires use of two Data Assets - the SMSLimbSet and the SMSBodyPartPreset
+
+First the SMSBodyPartPresetAsset must be filled out with the limbs and exclusions required,
+then when both assets are loaded into the UI and generation is run, the SMSLimbSet will be populated with the required
+references for the RuntimeComponent.  The Component will automatically detect this asset if the base mesh matches,
+and no further setup is required
+
