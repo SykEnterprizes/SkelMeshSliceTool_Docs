@@ -8,3 +8,18 @@ The UI consists of two Data Asset pickers, a text box to name the desired save f
 
 Typically, naming the save folder would consist of - /Game/YourLimbFolder/IndividualCharacterMeshLimbs.  
 If no text is typed, /Game/Limbs is used as a default.
+
+Getting Started 
+---
+
+Two data assets are required for the UI's inputs - 
+
+The SMSBodyPartPresetAsset - 
+This consists of adding elements to give the part a name, which bone it is in the mesh's skeleton,
+and any bones in the extracted bone chain that are to be excluded
+![UI Overview](../Images/BodyPartPresetAsset.jpg)
+
+And the SMSLimbSetAsset - 
+This is the asset that all of the base mesh, and extracted pieces references are held and used
+by the URuntimeCutComponent
+![UI Overview](../Images/LimbSetDataAsset.jpg)
