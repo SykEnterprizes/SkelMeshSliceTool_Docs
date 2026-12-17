@@ -27,3 +27,6 @@ by the URuntimeCutComponent
 Use is as simple as firstly picking a Source Mesh in the main UI, filling in the required Batch Generation UI, and pressing Generate Presets.
 If a skeleton naming convention is shared, the same preset Data Asset may be used for multiple characters
 ![UI Overview](../Images/BatchGeneration_Filled.jpg)
+
+The generated limbs and physics assets should then be checked to make sure they perform as expected in persona during simulation.
+
