@@ -20,6 +20,6 @@ and any bones in the extracted bone chain that are to be excluded
 ![UI Overview](../Images/BodyPartPresetAsset.jpg)
 
 And the SMSLimbSetAsset - 
-This is the asset that all of the base mesh, and extracted pieces references are held and used
+This is the asset that all of the source mesh, and extracted pieces references are held and used
 by the URuntimeCutComponent
 ![UI Overview](../Images/LimbSetDataAsset.jpg)
