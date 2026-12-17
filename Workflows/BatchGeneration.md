@@ -1,32 +1,37 @@
-RuntimeCutComponent Mesh generation
----
+# Batch Limb Generation
 
+Generates every body-part limb for a character, with a physics asset for each, in one click. The runtime cut component spawns these limbs as the severed pieces when a part is cut off.
 
-![UI Overview](../Images/BatchGeneration.jpg)
+![Batch generation window](../Images/BatchGeneration.jpg)
 
-The UI consists of two Data Asset pickers, a text box to name the desired save folder, and the Generation activation
+The window has two Data Asset pickers, a save folder box and the **Generate Presets** button.
 
-Typically, naming the save folder would consist of - /Game/YourLimbFolder/IndividualCharacterMeshLimbs.  
-If no text is typed, /Game/Limbs is used as a default.
+## Before you start
 
-Getting Started 
----
+- The source mesh needs a physics asset. Each limb's joint limits, masses and body shapes are copied from it, so check that it simulates well first.
+- Two data assets are used as inputs.
 
-Two data assets are required for the UI's inputs - 
+**SMSBodyPartPresetAsset** lists the parts to extract. Each element has a part name, the bone the part starts at, and any bones in that chain to leave out. For the UE mannequin, ArmL starts at `upperarm_l` with nothing excluded, and TorsoOnly starts at `spine_01` and excludes `clavicle_l`, `clavicle_r` and `neck_01`.
 
-The SMSBodyPartPresetAsset - 
-This consists of adding elements to give the part a name, which bone it is in the mesh's skeleton,
-and any bones in the extracted bone chain that are to be excluded
-![UI Overview](../Images/BodyPartPresetAsset.jpg)
+![Body part preset asset](../Images/BodyPartPresetAsset.jpg)
 
-And the SMSLimbSetAsset - 
-This is the asset that all of the source mesh, and extracted pieces references are held and used
-by the URuntimeCutComponent
-![UI Overview](../Images/LimbSetDataAsset.jpg)
+**SMSLimbSetAsset** records the source mesh and the limbs generated from it. The runtime cut component finds the set for its mesh and uses it automatically.
 
-Use is as simple as firstly picking a Source Mesh in the main UI, filling in the required Batch Generation UI, and pressing Generate Presets.
-If a skeleton naming convention is shared, the same preset Data Asset may be used for multiple characters
-![UI Overview](../Images/BatchGeneration_Filled.jpg)
+![Limb set asset](../Images/LimbSetDataAsset.jpg)
 
-The generated limbs and physics assets should then be checked to make sure they perform as expected in persona during simulation.
+Characters that share a skeleton naming convention can share one preset asset.
 
+## Generate
+
+1. Pick the Source Mesh in the main window.
+2. Pick the two data assets.
+3. Type a save folder, for example `/Game/YourLimbFolder/CharacterName`. If it's empty, `/Game/Limbs` is used.
+4. Press **Generate Presets**.
+
+![Batch generation window, filled in](../Images/BatchGeneration_Filled.jpg)
+
+Each part is saved as `SK_<Mesh>_<Part>`, with its `PA_` physics asset beside it. Existing assets are never overwritten: a repeat run adds `_02`, `_03` copies, so delete the old ones first. A full run replaces the contents of the limb set.
+
+## Check the result
+
+Open the generated limbs and physics assets and simulate them. Bodies should sit only on the part's own bones, joints should bend the natural way, and nothing should jitter. Adjust anything that doesn't in the Physics Asset editor.
