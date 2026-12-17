@@ -24,5 +24,6 @@ This is the asset that all of the source mesh, and extracted pieces references a
 by the URuntimeCutComponent
 ![UI Overview](../Images/LimbSetDataAsset.jpg)
 
-Use is as simple as filling in the UI, and pressing Generate Presets
+Use is as simple as firstly picking a Source Mesh in the main UI, filling in the required Batch Generation UI, and pressing Generate Presets.
+If a skeleton naming convention is shared, the same preset Data Asset may be used for multiple characters
 ![UI Overview](../Images/BatchGeneration_Filled.jpg)
