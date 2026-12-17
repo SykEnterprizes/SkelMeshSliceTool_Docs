@@ -23,3 +23,6 @@ And the SMSLimbSetAsset -
 This is the asset that all of the source mesh, and extracted pieces references are held and used
 by the URuntimeCutComponent
 ![UI Overview](../Images/LimbSetDataAsset.jpg)
+
+Use is as simple as filling in the UI, and pressing Generate Presets
+![UI Overview](../Images/BatchGeneration_Filled.jpg)
