@@ -39,7 +39,7 @@
 
 | Setting | Default | What it does |
 |---|---|---|
-| Is Human | On | On: holes, caps, tunnels (with Force Tunnel) and severing, for characters. Off: caps, hits punch a cylinder through all layers (with Force Tunnel), for props and vehicles, with no tunnels |
+| Is Human | On | On: holes, caps, tunnels (with Force Tunnel) and severing, for characters. Off: caps, hits punch a cylinder through all layers (with Force Tunnel), for props and vehicles |
 
 ### Punch-through
 
