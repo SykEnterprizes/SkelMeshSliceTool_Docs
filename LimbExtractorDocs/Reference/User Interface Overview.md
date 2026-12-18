@@ -154,5 +154,5 @@ Batch generation creates the limb meshes that the Runtime Cut Component spawns a
 
 It uses two Data Assets: the SMSBodyPartPreset (which parts to extract) and the SMSLimbSet (where the results are recorded). The Runtime Component finds the limb set automatically when its mesh matches the source mesh.
 
-The full workflow is in [Batch Limb Generation](../../RuntimeComponent/LimbGeneration.md) in the Runtime Component docs.
+The full workflow is in [Batch Limb Generation](../../RuntimeComponentDocs/LimbGeneration.md) in the Runtime Component docs.
 
