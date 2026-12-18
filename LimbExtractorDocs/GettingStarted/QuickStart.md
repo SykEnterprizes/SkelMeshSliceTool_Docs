@@ -2,11 +2,13 @@
 
 ## 1. Open the Limb Extractor Tool
 
-Navigate to All/Plugins/SkelMeshSliceTool Content/WBP_LimbExtractorTool
+Open the UI via the menu - select LimbExtractor
 
-![Navigate to The Plugin](../Images/WBP_Location.jpg)
+![Open Via Menu](../Images/OpenUI.jpg)
 
-Navigate to WBP_LimbExtractorTool - Right Click and select 'Run Editor Utility Widget'
+Or Open via the file - Navigate to WBP_LimbExtractorTool - Right Click and select 'Run Editor Utility Widget'
+
+![Open Via BP file](../Images/WidgetLocation.jpg)
 
 The tool runs editor-only and DOES NOT modify the source mesh
 
