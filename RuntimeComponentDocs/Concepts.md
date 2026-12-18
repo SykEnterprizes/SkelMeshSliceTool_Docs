@@ -52,7 +52,7 @@ Once any slot has the parameter, only Damage sections get holes and caps. A shot
 
 ## Punch-through
 
-For vehicles and layered meshes. With **Punch Through** on, a cylinder along the shot masks everything in Damage and Hide sections. There's no hole group, cap or tunnel. Non-human targets raise **On Object Part Hit**.
+For vehicles and other non-character meshes. With **Is Human** off, every hit masks a cylinder along the shot through all Damage and Hide sections. There is no hole group, cap or tunnel, and **On Object Part Hit** fires.
 
 ## Performance
 
