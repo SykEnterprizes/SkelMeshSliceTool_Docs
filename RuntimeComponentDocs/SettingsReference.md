@@ -35,6 +35,12 @@
 | Sever Axis From Skeleton | Off | Takes the slice direction from the skeleton's child bones instead of parent to bone |
 | Sever Limb Props | Empty | Premade limbs for severed pieces. When empty, the limb set matching the mesh is loaded |
 
+### Target type
+
+| Setting | Default | What it does |
+|---|---|---|
+| Is Human | On | On: holes, caps, tunnels (with Force Tunnel) and severing, for characters. Off: caps, hits punch a cylinder through all layers (with Force Tunnel), for props and vehicles |
+
 ### Punch-through
 
 | Setting | Default | What it does |
