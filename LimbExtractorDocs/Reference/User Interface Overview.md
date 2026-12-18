@@ -148,14 +148,11 @@ After generation:
 
 This step is separated intentionally to allow iteration without regenerating meshes unnecessarily.
 
-RuntimeCutComponentPresets
+Batch Limb Generation
 ---
-Batch Generation is available to create limb sections without capping, for use with the Runtime Component.
-The Runtime Component automatically creates caps where needed on the mesh.  
-Auto generation requires use of two Data Assets - the SMSLimbSet and the SMSBodyPartPreset
+Batch generation creates the limb meshes that the Runtime Cut Component spawns as severed pieces. The limbs are generated uncapped, because the Runtime Component builds its own caps, and each limb gets its own physics asset.
 
-First the SMSBodyPartPresetAsset must be filled out with the limbs and exclusions required,
-then when both assets are loaded into the UI and generation is run, the SMSLimbSet will be populated with the required
-references for the RuntimeComponent.  The Component will automatically detect this asset if the base mesh matches,
-and no further setup is required
+It uses two Data Assets: the SMSBodyPartPreset (which parts to extract) and the SMSLimbSet (where the results are recorded). The Runtime Component finds the limb set automatically when its mesh matches the source mesh.
+
+The full workflow is in [Batch Limb Generation](../../RuntimeComponent/LimbGeneration.md) in the Runtime Component docs.
 
