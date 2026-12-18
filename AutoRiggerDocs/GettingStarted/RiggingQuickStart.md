@@ -13,9 +13,12 @@ This guide walks you through the complete process of rigging and skinning a huma
 
 ## Step 1 — Open the AutoRigger Editor Utility
 
-In the Content Browser, locate the **UAutoRigger** editor utility and right-click and select **Run Editor Utility** to open it. This launches the rigging panel inside the Unreal editor.
+Open the Autorigger via the menu - 
 
-![Open AutoRigger Tool](../Images/WBP_Location.jpg)
+![Open AutoRigger Tool](../Images/OpenUI.jpg)
+
+Or open the WBP_AutoRigger by right-clicking and selecting 'Run Editor Utility Widget'
+![Open AutoRigger Tool](../Images/WidgetLocation.jpg)
 
 ---
 
