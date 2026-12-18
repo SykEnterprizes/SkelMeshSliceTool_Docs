@@ -4,7 +4,7 @@ Generates every body-part limb for a character, with a physics asset for each, i
 
 ![Batch generation window](Images/BatchGeneration.jpg)
 
-The window has two Data Asset pickers, a save folder box and the **Generate Presets** button. The rest of the tool is described in the [Limb Extractor docs](../LimbExtractor/Reference/User%20Interface%20Overview.md).
+The window has two Data Asset pickers, a save folder box and the **Generate Presets** button. The rest of the tool is described in the [Limb Extractor docs](../LimbExtractorDocs/Reference/User%20Interface%20Overview.md).
 
 ## Before you start
 
